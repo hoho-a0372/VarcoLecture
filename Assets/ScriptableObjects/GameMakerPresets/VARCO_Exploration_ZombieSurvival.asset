@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 0}
+  m_Name: VARCO_Exploration_ZombieSurvival
+  m_EditorClassIdentifier: Assembly-CSharp-Editor:VARCO_Workshop.Editor:VARCOGameMakerPreset
+  genre: 1
+  sceneMode: 0
+  recipe: 8
+  blockTemplate: 8
+  playerCharacter: 2
+  enemyCharacter: 2
+  difficulty: 2
+  cameraPreset: 2
+  playerMovement: 1
+  itemGoal: 0
+  waveEnemyCount: 4
+  countdownSeconds: 180
+  blockPlayer: 1
+  blockWeapon: 1
+  blockEnemyWave: 1
+  blockItems: 0
+  blockGoal: 0
+  blockHealthPickup: 1
+  blockHazard: 1
+  blockCheckpoint: 1
+  blockFallRespawn: 1
+  blockMovingPlatform: 0
+  blockPuzzleDoor: 0
+  blockMovableBox: 0
+  blockCover: 1
+  blockCountdown: 1
+  blockHud: 1
+  blockVisuals: 1
+  blockSound: 1
+  createMissingObjects: 1
+  autoConnectPrefabs: 1
+  autoAnimations: 1
+  autoSounds: 1
+  addModernHud: 1
+  applyVisualPreset: 1
+  runSafetyPass: 1
+  addSceneToBuild: 1
+  saveScene: 1

@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 0}
+  m_Name: VARCO_Platform_ObstacleRun
+  m_EditorClassIdentifier: Assembly-CSharp-Editor:VARCO_Workshop.Editor:VARCOGameMakerPreset
+  genre: 3
+  sceneMode: 0
+  recipe: 11
+  blockTemplate: 11
+  playerCharacter: 4
+  enemyCharacter: 4
+  difficulty: 2
+  cameraPreset: 1
+  playerMovement: 1
+  itemGoal: 4
+  waveEnemyCount: 1
+  countdownSeconds: 150
+  blockPlayer: 1
+  blockWeapon: 0
+  blockEnemyWave: 0
+  blockItems: 1
+  blockGoal: 1
+  blockHealthPickup: 1
+  blockHazard: 1
+  blockCheckpoint: 1
+  blockFallRespawn: 1
+  blockMovingPlatform: 1
+  blockPuzzleDoor: 0
+  blockMovableBox: 0
+  blockCover: 1
+  blockCountdown: 1
+  blockHud: 1
+  blockVisuals: 1
+  blockSound: 1
+  createMissingObjects: 1
+  autoConnectPrefabs: 1
+  autoAnimations: 1
+  autoSounds: 1
+  addModernHud: 1
+  applyVisualPreset: 1
+  runSafetyPass: 1
+  addSceneToBuild: 1
+  saveScene: 1
