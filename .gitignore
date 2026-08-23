@@ -78,3 +78,6 @@ crashlytics-build.properties
 /Assets/Bitgem/
 /Assets/DevDen Arch Viz Scotland/
 /Assets/kitchen props/
+/Assets/Bitgem/*.meta
+/Assets/DevDen Arch Viz Scotland/*.meta
+/Assets/kitchen props/*.meta
